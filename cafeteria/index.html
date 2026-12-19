@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Café Aroma - La mejor cafetería de Santiago. Café de especialidad, pastelería artesanal y ambiente acogedor.">
+    <title>Café Aroma | Café de Especialidad en Santiago</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1200&q=80" fetchpriority="high">
+    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=800&q=80">
+    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1561882468-9110e03e0f78?w=800&q=80">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="logo" aria-label="Café Aroma - Inicio">
+                <span class="logo-icon" aria-hidden="true">☕</span>
+                <span class="logo-text">Café Aroma</span>
+            </a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú">
+                <span class="hamburger" aria-hidden="true"></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu" role="list">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#menu" class="nav-link">Menú</a></li>
+                <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                <li><a href="#pedido" class="nav-link btn btn-primary">Hacer Pedido</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+        <section class="hero" id="inicio" aria-labelledby="hero-title">
+            <div class="hero-background" aria-hidden="true"></div>
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <span class="hero-badge">☕ Café de Especialidad</span>
+                    <h1 id="hero-title">El mejor café de Santiago,<br>hecho con pasión</h1>
+                    <p class="hero-description">
+                        Granos seleccionados de los mejores orígenes de América Latina,
+                        tostados artesanalmente y preparados por baristas expertos.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#menu" class="btn btn-primary btn-lg">Ver Menú</a>
+                        <a href="#nosotros" class="btn btn-outline btn-lg">Nuestra Historia</a>
+                    </div>
+                    <div class="hero-stats" role="list" aria-label="Estadísticas">
+                        <div class="stat" role="listitem">
+                            <span class="stat-number">15+</span>
+                            <span class="stat-label">Orígenes de café</span>
+                        </div>
+                        <div class="stat" role="listitem">
+                            <span class="stat-number">8</span>
+                            <span class="stat-label">Años de experiencia</span>
+                        </div>
+                        <div class="stat" role="listitem">
+                            <span class="stat-number">4.9★</span>
+                            <span class="stat-label">Calificación Google</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image" aria-hidden="true">
+                    <div class="hero-image-inner">
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80" alt="Barista preparando café de especialidad en Café Aroma" loading="eager" fetchpriority="high" class="hero-photo">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section class="menu" id="menu" aria-labelledby="menu-title">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-badge">Nuestro Menú</span>
+                    <h2 id="menu-title">Café y Pastelería Artesanal</h2>
+                    <p class="section-description">Precios en pesos chilenos (CLP). Todos nuestros granos son de comercio justo y tostados localmente.</p>
+                </header>
+
+                <div class="menu-tabs" role="tablist" aria-label="Categorías del menú">
+                    <button class="menu-tab active" role="tab" aria-selected="true" aria-controls="panel-espresso" id="tab-espresso" data-tab="espresso">☕ Espresso</button>
+                    <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-leche" id="tab-leche" data-tab="leche">🥛 Con Leche</button>
+                    <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-frio" id="tab-frio" data-tab="frio">🧊 Fríos</button>
+                    <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-comida" id="tab-comida" data-tab="comida">🥐 Pastelería</button>
+                </div>
+
+                <!-- Espresso Panel -->
+                <div class="menu-panel active" role="tabpanel" id="panel-espresso" aria-labelledby="tab-espresso">
+                    <div class="menu-grid">
+                        <article class="menu-item">
+                            <div class="menu-item-image" aria-hidden="true">
+                                <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=400&q=80" alt="Espresso simple en taza de cerámica blanca" loading="lazy" class="menu-photo">
+                            </div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3 class="menu-item-name">Espresso Simple</h3>
+                                    <span class="menu-item-price">$1.800</span>
+                                </div>
+                                <p class="menu-item-description">30ml de café intenso con crema dorada. Granos 100% Arábica.</p>
+                                <div class="menu-item-tags">
+                                    <span class="tag tag-intensity">Intensidad: ●●●●○</span>
+                                    <span class="tag tag-origin">Colombia</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image" aria-hidden="true">
+                                <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=400&q=80" alt="Doppio - doble espresso en taza pequeña" loading="lazy" class="menu-photo">
+                            </div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3 class="menu-item-name">Doppio</h3>
+                                    <span class="menu-item-price">$2.500</span>
+                                </div>
+                                <p class="menu-item-description">Doble shot de espresso (60ml). Para los que necesitan más energía.</p>
+                                <div class="menu-item-tags">
+                                    <span class="tag tag-intensity">Intensidad: ●●●●●</span>
+                                    <span class="tag tag-origin">Brasil</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image" aria-hidden="true">
+                                <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=400&q=80" alt="Americano - espresso con agua caliente" loading="lazy" class="menu-photo">
+                            </div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3 class="menu-item-name">Americano</h3>
+                                    <span class="menu-item-price">$2.200</span>
+                                </div>
+                                <p class="menu-item-description">Espresso doble con agua caliente (180ml). Suave y aromático.</p>
+                                <div class="menu-item-tags">
+                                    <span class="tag tag-intensity">Intensidad: ●●●○○</span>
+                                    <span class="tag tag-origin">Etiopía</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image" aria-hidden="true">
+                                <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=400&q=80" alt="Macchiato - espresso con leche vaporizada" loading="lazy" class="menu-photo">
+                            </div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3 class="menu-item-name">Macchiato</h3>
+                                    <span class="menu-item-price">$2.300</span>
+                                </div>
+                                <p class="menu-item-description">Espresso "manchado" con una nube de leche vaporizada.</p>
+                                <div class="menu-item-tags">
+                                    <span class="tag tag-intensity">Intensidad: ●●●●○</span>
+                                    <span class="tag tag-origin">Guatemala</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Con Leche Panel -->
+                <div class="menu-panel" role="tabpanel" id="panel-leche" aria-labelledby="tab-leche" hidden>
+                    <div class="menu-grid">
+                        <article class="menu-item">
+                            <div class="menu-item-image" aria-hidden="true">
+                                <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400&q=80" alt="Cappuccino con arte latte en taza de cerámica" loading="lazy" class="menu-photo">
+                            </div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3 class="menu-item-name">Cappuccino</h3>
+                                    <span class="menu-item-price">$3.200</span>
+                                </div>
+                                <p class="menu-item-description">Espresso, leche vaporizada y espuma en partes iguales (180ml). Clásico italiano.</p>
+                                <div class="menu-item-tags">
+                                    <span class="tag tag-intensity">Intensidad: ●●●○○</span>
+                                    <span class="tag tag-milk">Leche entera / Avena (+$300)</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image" aria-hidden="true">
+                                <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=400&q=80" alt="Latte con arte latte detallado" loading="lazy" class="menu-photo">
+                            </div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3 class="menu-item-name">Latte</h3>
+                                    <span class="menu-item-price">$3.300</span>
+                                </div>
+                                <p class="menu-item-description">Espresso doble con abundante leche vaporizada y fina capa de espuma (240ml).</p>
+                                <div class="menu-item-tags">
+                                    <span class="tag tag-intensity">Intensidad: ●●○○○</span>
+                                    <span class="tag tag-milk">Leche entera / Avena / Almendra (+$300)</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image" aria-hidden="true">
+                                <img src="https://images.unsplash.com/photo-1561882468-9110e03e0f78?w=400&q=80" alt="Flat White en taza de cerámica blanca" loading="lazy" class="menu-photo">
+                            </div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3 class="menu-item-name">Flat White</h3>
+                                    <span class="menu-item-price">$3.400</span>
+                                </div>
+                                <p class="menu-item-description">Doble ristretto con leche microespuma sedosa (160ml). Estilo australiano.</p>
+                                <div class="menu-item-tags">
+                                    <span class="tag tag-intensity">Intensidad: ●●●●○</span>
+                                    <span class="tag tag-milk">Solo leche entera</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image" aria-hidden="true">
+                                <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=400&q=80" alt="Mocha con chocolate y crema batida" loading="lazy" class="menu-photo">
+                            </div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3 class="menu-item-name">Mocha</h3>
+                                    <span class="menu-item-price">$3.800</span>
+                                </div>
+                                <p class="menu-item-description">Espresso, chocolate artesanal 70% cacao, leche vaporizada y crema batida.</p>
+                                <div class="menu-item-tags">
+                                    <span class="tag tag-intensity">Intensidad: ●●●○○</span>
+                                    <span class="tag tag-sweet">Dulce</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Fríos Panel -->
+                <div class="menu-panel" role="tabpanel" id="panel-frio" aria-labelledby="tab-frio" hidden>
+                    <div class="menu-grid">
+                        <article class="menu-item">
+                            <div class="menu-item-image" aria-hidden="true">
+                                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&q=80" alt="Cold Brew en vaso alto con hielo" loading="lazy" class="menu-photo">
+                            </div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3 class="menu-item-name">Cold Brew</h3>
+                                    <span class="menu-item-price">$3.500</span>
+                                </div>
+                                <p class="menu-item-description">Extracción en frío 18 horas. Suave, dulce, sin acidez (300ml).</p>
+                                <div class="menu-item-tags">
+                                    <span class="tag tag-intensity">Intensidad: ●●○○○</span>
+                                    <span class="tag tag-origin">Perú</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image" aria-hidden="true">
+                                <img src="https://images.unsplash.com/photo-1517487881594-2787fef5ebf7?w=400&q=80" alt="Iced Latte en vaso de vidrio con hielo" loading="lazy" class="menu-photo">
+                            </div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3 class="menu-item-name">Iced Latte</h3>
+                                    <span class="menu-item-price">$3.600</span>
+                                </div>
+                                <p class="menu-item-description">Espresso doble sobre hielo con leche fría (350ml). Refrescante y cremoso.</p>
+                                <div class="menu-item-tags">
+                                    <span class="tag tag-intensity">Intensidad: ●●○○○</span>
+                                    <span class="tag tag-milk">Leche entera / Avena / Almendra (+$300)</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image" aria-hidden="true">
+                                <img src="https://images.unsplash.com/photo-1553530666-ba11a7da3888?w=400&q=80" alt="Frappé de café con crema batida" loading="lazy" class="menu-photo">
+                            </div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3 class="menu-item-name">Frappé de Café</h3>
+                                    <span class="menu-item-price">$4.200</span>
+                                </div>
+                                <p class="menu-item-description">Café, leche, hielo y jarabe de vainilla licuado. Con crema batida (400ml).</p>
+                                <div class="menu-item-tags">
+                                    <span class="tag tag-intensity">Intensidad: ●○○○○</span>
+                                    <span class="tag tag-sweet">Muy dulce</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image" aria-hidden="true">
+                                <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=400&q=80" alt="Affogato con helado de vainilla y espresso" loading="lazy" class="menu-photo">
+                            </div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3 class="menu-item-name">Affogato</h3>
+                                    <span class="menu-item-price">$3.900</span>
+                                </div>
+                                <p class="menu-item-description">Helado de vainilla artesanal "ahogado" en espresso caliente. Postre y café en uno.</p>
+                                <div class="menu-item-tags">
+                                    <span class="tag tag-intensity">Intensidad: ●●●○○</span>
+                                    <span class="tag tag-sweet">Postre</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Pastelería Panel -->
+                <div class="menu-panel" role="tabpanel" id="panel-comida" aria-labelledby="tab-comida" hidden>
+                    <div class="menu-grid">
+                        <article class="menu-item">
+                            <div class="menu-item-image" aria-hidden="true">
+                                <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=400&q=80" alt="Croissant de mantequilla dorado" loading="lazy" class="menu-photo">
+                            </div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3 class="menu-item-name">Croissant de Mantequilla</h3>
+                                    <span class="menu-item-price">$2.800</span>
+                                </div>
+                                <p class="menu-item-description">Hojaldre artesanal, crujiente por fuera, suave por dentro. Hecho fresco cada mañana.</p>
+                                <div class="menu-item-tags">
+                                    <span class="tag tag-vegan">Vegetariano</span>
+                                    <span class="tag tag-popular">⭐ Más pedido</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image" aria-hidden="true">
+                                <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=400&q=80" alt="Pain au chocolat con chocolate derretido" loading="lazy" class="menu-photo">
+                            </div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3 class="menu-item-name">Pain au Chocolat</h3>
+                                    <span class="menu-item-price">$3.200</span>
+                                </div>
+                                <p class="menu-item-description">Croissant relleno con chocolate belga 70% cacao. Tibio y derretido.</p>
+                                <div class="menu-item-tags">
+                                    <span class="tag tag-vegan">Vegetariano</span>
+                                    <span class="tag tag-popular">⭐ Favorito</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image" aria-hidden="true">
+                                <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?w=400&q=80" alt="Cinnamon roll con glaseado de queso crema" loading="lazy" class="menu-photo">
+                            </div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3 class="menu-item-name">Cinnamon Roll</h3>
+                                    <span class="menu-item-price">$3.500</span>
+                                </div>
+                                <p class="menu-item-description">Espiral de canela con glaseado de queso crema. Tamaño generoso, recién horneado.</p>
+                                <div class="menu-item-tags">
+                                    <span class="tag tag-vegan">Vegetariano</span>
+                                    <span class="tag tag-sweet">Dulce</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image" aria-hidden="true">
+                                <img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?w=400&q=80" alt="Scones de arándanos con mermelada" loading="lazy" class="menu-photo">
+                            </div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3 class="menu-item-name">Scones de Arándanos</h3>
+                                    <span class="menu-item-price">$2.900</span>
+                                </div>
+                                <p class="menu-item-description">Dos scones tibios con arándanos frescos, servidos con mantequilla y mermelada casera.</p>
+                                <div class="menu-item-tags">
+                                    <span class="tag tag-vegan">Vegetariano</span>
+                                    <span class="tag tag-fruit">Frutos rojos</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image" aria-hidden="true">
+                                <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=400&q=80" alt="Brownie sin gluten con nueces" loading="lazy" class="menu-photo">
+                            </div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3 class="menu-item-name">Brownie Sin Gluten</h3>
+                                    <span class="menu-item-price">$3.300</span>
+                                </div>
+                                <p class="menu-item-description">Brownie denso de chocolate 70% cacao, harina de almendra, nueces. Sin gluten certificado.</p>
+                                <div class="menu-item-tags">
+                                    <span class="tag tag-gf">Sin gluten</span>
+                                    <span class="tag tag-vegan">Vegetariano</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image" aria-hidden="true">
+                                <img src="https://images.unsplash.com/photo-1607958996333-41aef7caefaa?w=400&q=80" alt="Muffin vegano de plátano y avena" loading="lazy" class="menu-photo">
+                            </div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3 class="menu-item-name">Muffin Vegano</h3>
+                                    <span class="menu-item-price">$3.100</span>
+                                </div>
+                                <p class="menu-item-description">Muffin de plátano, avena y chips de chocolate oscuro. Sin lácteos ni huevo.</p>
+                                <div class="menu-item-tags">
+                                    <span class="tag tag-vegan">100% Vegano</span>
+                                    <span class="tag tag-healthy">Saludable</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="nosotros" aria-labelledby="about-title">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image" aria-hidden="true">
+                        <div class="about-image-inner">
+                            <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=800&q=80" alt="Tostadora de café artesanal con granos" loading="lazy" class="about-photo">
+                        </div>
+                    </div>
+                    <div class="about-content">
+                        <header class="section-header">
+                            <span class="section-badge">Nuestra Historia</span>
+                            <h2 id="about-title">Más que café, una experiencia</h2>
+                        </header>
+                        <div class="about-text">
+                            <p>
+                                <strong>Café Aroma</strong> nació en 2016 en el corazón de Providencia, Santiago,
+                                con una misión simple: traer el mejor café de especialidad a Chile a precios justos.
+                            </p>
+                            <p>
+                                Trabajamos directamente con caficultores de Colombia, Brasil, Etiopía, Guatemala y Perú,
+                                pagando precios por encima del comercio justo. Nuestros granos llegan verdes y los
+                                tostamos nosotros mismos en nuestra tostadora Probat de 12kg, perfilando cada origen
+                                para resaltar sus notas únicas.
+                            </p>
+                            <p>
+                                Cada taza que servimos pasa por las manos de baristas certificados SCA,
+                                calibrando molienda, temperatura y tiempo de extracción para que el resultado
+                                sea consistente, delicioso y memorable.
+                            </p>
+                        </div>
+                        <div class="about-values" role="list" aria-label="Nuestros valores">
+                            <article class="value" role="listitem">
+                                <div class="value-icon" aria-hidden="true">🌱</div>
+                                <h3 class="value-title">Sostenibilidad</h3>
+                                <p class="value-description">Comercio directo, empaques compostables, residuos cero.</p>
+                            </article>
+                            <article class="value" role="listitem">
+                                <div class="value-icon" aria-hidden="true">🎯</div>
+                                <h3 class="value-title">Calidad</h3>
+                                <p class="value-description">Granos 84+ puntos SCA, tostado artesanal, extracción precisa.</p>
+                            </article>
+                            <article class="value" role="listitem">
+                                <div class="value-icon" aria-hidden="true">🤝</div>
+                                <h3 class="value-title">Comunidad</h3>
+                                <p class="value-description">Talleres gratuitos, apoyo a productores, espacio de encuentro.</p>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact/Location Section -->
+        <section class="contact" id="contacto" aria-labelledby="contact-title">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-badge">Visítanos</span>
+                    <h2 id="contact-title">Estamos en Providencia</h2>
+                    <p class="section-description">Ven a disfrutar tu café en nuestro espacio acogedor con WiFi gratis y enchufes para trabajar.</p>
+                </header>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon" aria-hidden="true">📍</div>
+                            <div>
+                                <h3>Dirección</h3>
+                                <p>Av. Pedro de Valdivia 456, Local 12<br>Providencia, Santiago, Región Metropolitana</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon" aria-hidden="true">🕐</div>
+                            <div>
+                                <h3>Horarios</h3>
+                                <p>Lunes a Viernes: 7:00 - 20:00<br>Sábados: 8:00 - 19:00<br>Domingos: 9:00 - 18:00</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon" aria-hidden="true">📞</div>
+                            <div>
+                                <h3>Contacto</h3>
+                                <p>+56 2 2345 6789<br>hola@cafearoma.cl<br>@cafearoma_cl</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon" aria-hidden="true">🚇</div>
+                            <div>
+                                <h3>Cómo llegar</h3>
+                                <p>Metro Pedro de Valdivia (Línea 1) - Salida Oriente<br>Buses: 201, 203, 207, 211, 405, 406, 412, 420</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-map" aria-label="Mapa de ubicación">
+                        <div class="map-placeholder">
+                            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80" alt="Interior acogedor de cafetería con mesas y luz natural" loading="lazy" class="contact-photo">
+                            <p class="map-note">Nuestro espacio en Providencia - Abrir en Google Maps</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Order CTA Section -->
+        <section class="order-cta" id="pedido" aria-labelledby="order-title">
+            <div class="container">
+                <div class="order-card">
+                    <div class="order-content">
+                        <h2 id="order-title">¿Listo para tu café?</h2>
+                        <p>Pide por WhatsApp y pásalo a retirar, o ven a disfrutarlo en el local.</p>
+                        <a href="https://wa.me/56912345678?text=Hola%2C%20quisiera%20hacer%20un%20pedido%20en%20Caf%C3%A9%20Aroma" class="btn btn-whatsapp btn-lg" target="_blank" rel="noopener noreferrer">
+                            <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.454.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378 3.44 3.44 0 01-.39-.215l-1.847-.544a.587.587 0 01-.23-.572l.35-1.846a3.44 3.44 0 01-.216-.39 9.86 9.86 0 01-1.378-5.031.58.58 0 01.527-.52h.006c1.333.021 2.62.299 3.816.827a9.825 9.825 0 003.375 2.562 9.867 9.867 0 002.562 3.375c.528 1.196.806 2.483.827 3.816a.581.581 0 01-.528.527z"/></svg>
+                            Pedir por WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo" aria-label="Café Aroma - Inicio">
+                        <span class="logo-icon" aria-hidden="true">☕</span>
+                        <span class="logo-text">Café Aroma</span>
+                    </a>
+                    <p class="footer-tagline">Café de especialidad tostado en Santiago desde 2016</p>
+                    <div class="footer-social" role="list" aria-label="Redes sociales">
+                        <a href="#" class="social-link" aria-label="Instagram" role="listitem">📷</a>
+                        <a href="#" class="social-link" aria-label="Facebook" role="listitem">📘</a>
+                        <a href="#" class="social-link" aria-label="Twitter" role="listitem">🐦</a>
+                        <a href="#" class="social-link" aria-label="WhatsApp" role="listitem">💬</a>
+                    </div>
+                </div>
+                <nav class="footer-nav" aria-label="Enlaces rápidos">
+                    <h4>Enlaces rápidos</h4>
+                    <ul role="list">
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#menu">Menú</a></li>
+                        <li><a href="#nosotros">Nosotros</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </nav>
+                <nav class="footer-nav" aria-label="Menú">
+                    <h4>Menú</h4>
+                    <ul role="list">
+                        <li><a href="#menu">Espresso</a></li>
+                        <li><a href="#menu">Con Leche</a></li>
+                        <li><a href="#menu">Fríos</a></li>
+                        <li><a href="#menu">Pastelería</a></li>
+                    </ul>
+                </nav>
+                <div class="footer-contact">
+                    <h4>Contacto</h4>
+                    <address>
+                        Av. Pedro de Valdivia 456, Local 12<br>
+                        Providencia, Santiago<br>
+                        +56 2 2345 6789<br>
+                        <a href="mailto:hola@cafearoma.cl">hola@cafearoma.cl</a>
+                    </address>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Café Aroma. Todos los derechos reservados.</p>
+                <p class="footer-legal">
+                    <a href="#">Política de privacidad</a> ·
+                    <a href="#">Términos y condiciones</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
